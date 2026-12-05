@@ -1,0 +1,300 @@
+{
+  "kicadProjectRules": "457c8d8be105ff5d08eca7b3834ba9953f5cf688",
+  "schemaVersion": 1,
+  "setupState": {
+    "layerPreset": "fourLayer",
+    "layers": [
+      {
+        "name": "F.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "In1.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "In2.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "F.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "Dwgs.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Cmts.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco1.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco2.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Edge.Cuts",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Margin",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Fab",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Fab",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "User.1",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "User.2",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "User.3",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "User.4",
+        "visible": true,
+        "routingEnabled": false
+      }
+    ],
+    "traceWidthPresets": [
+      {
+        "label": "0.10 mm",
+        "widthMm": 0.1
+      },
+      {
+        "label": "0.127 mm",
+        "widthMm": 0.127
+      },
+      {
+        "label": "0.15 mm",
+        "widthMm": 0.15
+      },
+      {
+        "label": "0.20 mm",
+        "widthMm": 0.2
+      },
+      {
+        "label": "0.25 mm",
+        "widthMm": 0.25
+      },
+      {
+        "label": "0.30 mm",
+        "widthMm": 0.3
+      },
+      {
+        "label": "0.40 mm",
+        "widthMm": 0.4
+      },
+      {
+        "label": "0.50 mm",
+        "widthMm": 0.5
+      },
+      {
+        "label": "0.80 mm",
+        "widthMm": 0.8
+      },
+      {
+        "label": "1.00 mm",
+        "widthMm": 1.0
+      }
+    ],
+    "viaPresets": [
+      {
+        "label": "0.45 / 0.20",
+        "diameterMm": 0.45,
+        "drillMm": 0.2
+      },
+      {
+        "label": "0.60 / 0.30",
+        "diameterMm": 0.6,
+        "drillMm": 0.3
+      },
+      {
+        "label": "0.80 / 0.40",
+        "diameterMm": 0.8,
+        "drillMm": 0.4
+      },
+      {
+        "label": "1.00 / 0.50",
+        "diameterMm": 1.0,
+        "drillMm": 0.5
+      }
+    ],
+    "activeLayerName": "F.Cu",
+    "activeTraceWidthMm": 0.25,
+    "activeViaPreset": {
+      "label": "0.60 / 0.30",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    "defaultTextFontFace": "KiCad Font",
+    "snapToGrid": true,
+    "showGrid": true,
+    "gridSizeMm": 0.25,
+    "clearanceMm": 0.0,
+    "boardEdgeClearanceMm": 0.2
+  },
+  "boardConstraints": {
+    "minTraceWidthMm": 0.1,
+    "minClearanceMm": 0.1,
+    "minViaDiameterMm": 0.25,
+    "minViaDrillMm": 0.15,
+    "minAnnularMm": 0.05,
+    "minHoleMm": 0.15,
+    "holeToHoleMm": 0.2,
+    "holeClearanceMm": 0.2,
+    "ownFootprintHoleClearanceMm": 0.15,
+    "routingGroups": [],
+    "differentialPairs": []
+  },
+  "netClasses": [
+    {
+      "name": "Default",
+      "description": "",
+      "clearanceMm": 0.2,
+      "traceWidthMm": 0.25,
+      "viaDiameterMm": 0.6,
+      "viaDrillMm": 0.3,
+      "netNames": [
+        "BTN_A",
+        "BTN_B",
+        "BTN_DOWN",
+        "BTN_LEFT",
+        "BTN_RIGHT",
+        "BTN_SELECT",
+        "BTN_START",
+        "BTN_UP",
+        "GND",
+        "SCL",
+        "SDA"
+      ],
+      "netPatterns": [
+        "*"
+      ],
+      "diffPairWidthMm": 0.2,
+      "diffPairGapMm": 0.25
+    },
+    {
+      "name": "Default_W0.50",
+      "description": "",
+      "clearanceMm": 0.2,
+      "traceWidthMm": 0.5,
+      "viaDiameterMm": 0.6,
+      "viaDrillMm": 0.3,
+      "netNames": [
+        "+5V"
+      ],
+      "netPatterns": [
+        "*"
+      ],
+      "diffPairWidthMm": 0.2,
+      "diffPairGapMm": 0.25
+    },
+    {
+      "name": "Default_W0.40",
+      "description": "",
+      "clearanceMm": 0.2,
+      "traceWidthMm": 0.4,
+      "viaDiameterMm": 0.6,
+      "viaDrillMm": 0.3,
+      "netNames": [
+        "+3V3"
+      ],
+      "netPatterns": [
+        "*"
+      ],
+      "diffPairWidthMm": 0.2,
+      "diffPairGapMm": 0.25
+    }
+  ],
+  "deferredRawBlocks": [
+    "(covering\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",
+    "(plugging\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",
+    "(capping no)",
+    "(filling no)",
+    "(zone_defaults)"
+  ],
+  "pageSetup": {
+    "paperSize": "Infinite",
+    "paperPortrait": false
+  }
+}
