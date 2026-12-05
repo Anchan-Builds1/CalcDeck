@@ -1,4 +1,4 @@
-Item,Qty,Ref,Description,Part/Value,Notes,Unit Price (Ref),AliExpress Link
-1,1,U1,ESP32 DevKit V1,ESP32-WROOM-32 DevKit V1,Main microcontroller,~$4.37,https://www.aliexpress.com/item/1005008268175018.html
-2,1,DISP1,OLED Display,SSD1306 128x64 I2C,Shows menu / falls back to WiFi if missing,~$2.75,https://www.aliexpress.com/item/1005010339125215.html
-3,8,SW1-SW8,Tactile Push Buttons,6x6x5mm THT,4 for D-pad + 4 action buttons,~$0.04/each,https://www.aliexpress.com/item/1005006514489341.html
+Item,Qty,Ref,Description,Part/Value,Notes,Unit Price (Ref),AliExpress Link,Nepal Duty (Est.),Nepal VAT (13%),AliExpress Tax/Fee (Est.)
+1,1,U1,ESP32 DevKit V1,ESP32-WROOM-32 DevKit V1,Main microcontroller,~$4.37,https://www.aliexpress.com/item/1005008268175018.html,~15%,Calculated on (CIF+Duty),May be included at checkout
+2,1,DISP1,OLED Display,SSD1306 128x64 I2C,Shows menu / falls back to WiFi if missing,~$2.75,https://www.aliexpress.com/item/1005010339125215.html,~15%,Calculated on (CIF+Duty),May be included at checkout
+3,8,SW1-SW8,Tactile Push Buttons,6x6x5mm THT,4 for D-pad + 4 action buttons,~$0.04/each,https://www.aliexpress.com/item/1005006514489341.html,~15%,Calculated on (CIF+Duty),May be included at checkout
