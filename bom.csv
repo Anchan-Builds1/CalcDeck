@@ -1,7 +1,6 @@
 Item,Qty,Description,Part/Value,Unit Price (USD),Total Price (USD),Notes
 1,5,Custom PCB (fabricate_Y3),Green 1.6mm HASL,6.66,33.30,JLCPCB
 2,1,PCB Shipping,Estimated Delivery to Nepal,34.46,34.46,JLCPCB
-3,1,Coupon Discount,JLCPCB Promo,-10.00,-10.00,JLCPCB
 4,1,ESP32 DevKit V1,ESP32-WROOM-32,4.37,4.37,AliExpress
 5,1,OLED Display,SSD1306 128x64 I2C,2.75,2.75,AliExpress
 6,8,Tactile Push Buttons,6x6x5mm THT,0.04,0.32,AliExpress
