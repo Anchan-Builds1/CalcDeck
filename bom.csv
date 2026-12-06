@@ -1,14 +1,9 @@
-Item,Qty,Ref,Description,Part/Value,Notes,Unit Price (USD),Supplier/Link,Nepal Duty (Est.),Nepal VAT (13%),AliExpress Tax/Fee (Est.)
-1,1,U1,ESP32 DevKit V1,ESP32-WROOM-32 DevKit V1,Main microcontroller; pin count must match PCB header footprint,4.37,https://www.aliexpress.com/item/1005008268175018.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-2,2,J1-J2,Female Pin Headers,1x15 or 1x19 2.54mm,Pitch must match DevKit pin count; soldered to PCB,0.50,https://www.aliexpress.com/w/wholesale-2.54mm-female-header.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-3,1,J3,OLED Display,SSD1306 128x64 I2C 0.96in,4-pin I2C version; powered from 3V3 only,2.75,https://www.aliexpress.com/item/1005010339125215.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-4,1,J3,4-Pin Header,2.54mm male header,OLED connector; solder to PCB,0.10,https://www.aliexpress.com/w/wholesale-4-pin-header-2.54mm.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-5,8,SW1-SW8,Tactile Push Buttons,6x6x5mm THT,UP/DOWN/LEFT/RIGHT/A/B/START/SELECT; wire to GND,0.04,https://www.aliexpress.com/item/1005006514489341.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-6,1,U2,MT3608 Boost Converter,2A DC-DC Step-Up Module,Set to 5.0V before connecting; feeds J4 and VIN,0.41,https://www.aliexpress.com/item/32884332736.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-7,1,J4,2-Pin Header or Screw Terminal,2.54mm 2-pin,5V input from MT3608; IN+ to VIN IN- to GND,0.15,https://www.aliexpress.com/w/wholesale-2-pin-header-2.54mm.html,~15%,Calculated on (CIF+Duty),May be included at checkout
-8,1,BAT,Battery,18650 or Li-ion pack,Power source for MT3608 input; at least 500mA capability,5.00,Local supplier,~15%,Calculated on (CIF+Duty),N/A
-9,5,PCB,Custom PCB (fabricate_Y3),fabricate_Y3 Green 1.6mm HASL,Qty 5; 3-4 days lead time,6.66,JLCPCB,~15%,Calculated on (CIF+Duty),N/A
-10,1,SHIP,Shipping Cost,Estimated Delivery to Nepal,JLCPCB Shipping,34.46,JLCPCB,,,
-11,1,DISC,Coupon Discount,-$10.00 Off,Coupon applied at checkout,-10.00,JLCPCB,,,
-12,1,TOTAL,JLCPCB Subtotal,PCB + Shipping - Coupon,(Matches Screenshot),57.76,JLCPCB,,,
-13,1,GRAND TOTAL,Overall Project Total,All Components + JLCPCB Order,Est. Components ($14.14) + JLCPCB ($57.76),71.90,,,,
+Item,Qty,Description,Part/Value,Unit Price (USD),Total Price (USD),Notes
+1,5,Custom PCB (fabricate_Y3),Green 1.6mm HASL,6.66,33.30,JLCPCB
+2,1,PCB Shipping,Estimated Delivery to Nepal,34.46,34.46,JLCPCB
+3,1,Coupon Discount,JLCPCB Promo,-10.00,-10.00,JLCPCB
+4,1,ESP32 DevKit V1,ESP32-WROOM-32,4.37,4.37,AliExpress
+5,1,OLED Display,SSD1306 128x64 I2C,2.75,2.75,AliExpress
+6,8,Tactile Push Buttons,6x6x5mm THT,0.04,0.32,AliExpress
+7,1,AliExpress Shipping,Standard Shipping to Nepal,0.00,0.00,Free/Combined shipping
+8,1,TOTAL COST,Total Parts + Shipping,,65.20,Exact sum of rows above
