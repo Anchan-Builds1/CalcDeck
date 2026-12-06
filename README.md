@@ -66,8 +66,8 @@ a 4-pin header takes the SSD1306 OLED, and a 2-pin header brings in 5 V. The KiC
 | Storage | the ESP32's internal flash (settings, notes, best score, last known time). No SD card |
 | Wireless | built-in Wi-Fi: creates the `AnchanOS` network for the remote screen |
 | Optional extras | battery gauge (`BATTERY_ADC_PIN`) and an active buzzer for the timer alarm (`BUZZER_PIN`); both are off unless you set a pin in `config.h` |
-| PCB | KiCad 10 project `calcDeck`. Board size: _fill in_ mm |
-| Enclosure | a calculator case _(add a photo)_ |
+| PCB | KiCad 10 project `calcDeck`. Board size: 90 x 150 mm |
+
 
 ### How the parts connect
 
